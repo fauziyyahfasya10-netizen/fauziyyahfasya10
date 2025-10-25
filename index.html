@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Interaktif</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style> body { font-family: 'Inter', sans-serif; } </style>
+</head>
+  <body class="bg-gray-50 text-gray-800">
+  </body>
+</html>
+<!-- Navbar -->
+    <nav id="navbar" class="fixed w-full top-0 bg-white/80 backdrop-blur-md shadow-sm z-50">
+      <div class="container mx-auto flex justify-between items-center p-4">
+        <a href="#home" class="text-2xl font-bold text-pink-800">Fasya Fauziyyah</a>
+        <ul id="desktop-menu" class="hidden md:flex space-x-8">
+            <li><a href="#home" class="hover:text-pink-300">Home</a></li>
+            <li><a href="#about" class="hover:text-pink-300">Tentang</a></li>
+            <li><a href="#projects" class="hover:text-pink-300">Proyek</a></li>
+            <li><a href="#contact" class="hover:text-pink-300">Kontak</a></li>
+        </ul>
+        <button id="hamburger-btn" class="md:hidden z-50">
+          <i data-lucide="menu" class="w-7 h-7"></i>
+        </button>
+      </div>
+<!-- Menu untuk Mobile -->
+  <div id="mobile-menu" class="hidden md:hidden absolute top-0 left-0 w-full h-screen bg-white">
+    <ul class="flex flex-col items-center justify-center h-full space-y-8 text-xl font-medium">
+        <li><a href="#home" class="nav-link-mobile">Home</a></li>
+        <li><a href="#about" class="nav-link-mobile">Tentang</a></li>
+        <li><a href="#projects" class="nav-link-mobile">Proyek</a></li>
+        <li><a href="#contact" class="nav-link-mobile">Kontak</a></li>
+    </ul>
+  </div>
+    </nav> 
+</html>
+<!-- Hero Section -->
+<section id="home" class="min-h-screen flex items-center bg-pink-100/50 pt-24 md:pt-0">
+  <div class="container mx-auto flex flex-col-reverse md:flex-row items-center justify-between gap-10 px-6">
+    <!-- Teks Nama -->
+    <div class="md:w-1/2 text-center md:text-left">
+      <h2 class="text-4xl md:text-6xl font-extrabold mb-4 leading-tight text-pink-900">
+        Halo, nama Saya <br class="hidden md:block"/> <span class="text-pink-300">Fasya Fauziyyah</span>
+      </h2>
+      <p class="text-lg md:text-2xl mb-8 font-medium text-pink-300">
+        <span id="typing-effect"></span>
+      </p>
+      <a href="#projects" class="inline-block bg-pink-300 text-white px-8 py-3 rounded-full font-bold shadow-lg hover:bg-PINK-300 transform transition-transform duration-300">
+        Lihat Portofolio Saya
+      </a>
+    </div>
+    <!-- Gambar Profil -->
+    <div class="md:w-1/2 flex justify-center">
+      <div class="relative w-72 h-72 md:w-96 md:h-96">
+        <div class="absolute inset-0 bg-PINK-200 rounded-full blur-2xl opacity-50"></div>
+        <!-- Ubah link nya menjadi gambar kalian atau ubah hurufnya menjadi yang lain -->
+        <img src="https://placehold.co/400x400/FFFFFF/FE6DB6?text=FF" alt="Foto Profil" class="relative rounded-full shadow-2xl border-8 border-white w-full h-full object-cover"/>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Tentang Saya Section -->
+<section id="about" class=" bg-blue-100 py-24">
+  <div class="mx-auto p-6">
+      <!-- Teks Nama -->
+    <h3 class="text-3xl font-bold text-center mb-16">Tentang Saya</h3>
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <img class="rounded-2xl shadow-2xl shadow-indigo-200" src="https://placehold.co/600x450/71AFE2/FFFFFF?text=Fasya" alt="gambar saya" class="rounded-2xl shadow-xl w-full h-auto"/>
+      </div>
+      <div>
+        <p class="text-lg leading-relaxed mb-6 text-gray-600">
+          Saya adalah seorang pengembang web & mobile dengan hasrat untuk menciptakan aplikasi yang modern, responsif, dan fungsional. Saya percaya bahwa teknologi dapat memecahkan masalah nyata dan saya selalu antusias untuk belajar hal baru.
+        </p>
+        <p class="text-lg leading-relaxed mb-8 text-gray-600">
+          Dengan pengalaman dalam berbagai tumpukan teknologi, saya fokus pada penulisan kode yang bersih dan efisien untuk memberikan pengalaman pengguna terbaik.
+        </p>
+        <h4 class="text-2xl font-semibold mb-4">Keahlian saya</h4>
+        <div class="flex flex-wrap gap-4">
+          <span class="bg-gray-400 text-black-500 px-4 py-2 rounded-full font-extrabold flex items-center gap-2"><i data-lucide="figma" class="w-5 h-5 text-black-500"></i>Menggambar</span>
+          <span class="bg-gray-400 text-black-500 px-4 py-2 rounded-full font-extrabold flex items-center gap-2"><i data-lucide="smartphone" class="w-5 h-5 text-black-500"></i>Mengedit Video</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="py-24 bg-blue-100">
+  <div class="container mx-auto px-6">
+    <div class="">
+      <h3 class="section-title text-4xl font-bold text-center mb-16">
+        Project Terbaru
+      </h3>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
+      <!-- card 1 -->
+      <div class="bg-pink rounded-2xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-transform duration-300">
+        <div class="relative">
+          <img src="https://placehold.co/400x250/00A5E3/FFF?text=Proyek+2" alt="Gambar Proyek 1" class="w-full h-52 object-cover">
+          <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+          <a href="#" class="text-white bg-[#00B894] px-4 py-2 rounded-full font-semibold">Lihat Detail</a>
+        </div>
+      </div>
+          <div class="p-6">
+            <h4 class="text-2xl font-bold mb-2">Sistem E-Learning</h4>
+            <p class="text-gray-600 mb-4">
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Praesentium labore amet animi dolore possimus, perspiciatis ea unde quisquam saepe necessitatibus aspernatur assumenda reprehenderit sapiente itaque!.
+          </p>
+            <div class="flex flex-wrap gap-2">
+            <span class="text-sm bg-pink-100 text-blue-700 px-3 py-1 rounded-full">Flutter</span>
+            <span class="text-sm bg-orange-100 text-orange-700 px-3 py-1 rounded-full">Laravel</span>
+            <span class="text-sm bg-teal-100 text-teal-700 px-3 py-1 rounded-full">Tailwind</span>
+            <span class="text-sm bg-pink-100 text-pink-700 px-3 py-1 rounded-full">Javascrift</span>
+            </div>
+          </div>
+      </div>
+       <!-- Card 2 -->
+      <div class="bg-blue rounded-2xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-transform duration-300" data-aos="flip-up" data-aos-delay="200">
+        <div class="relative">
+          <img src="https://placehold.co/400x250/FF96C5/FFF?text=Proyek+1" alt="Gambar Proyek 1" class="w-full h-52 object-cover">
+          <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+            <a href="#" class="text-white bg-[#00B894] px-4 py-2 rounded-full font-semibold">Lihat Detail</a>
+          </div>
+        </div>
+        <div class="p-6">
+          <h4 class="text-2xl font-bold mb-2">Aplikasi E-Perpustakaan</h4>
+          <p class="text-gray-600 mb-4">Aplikasi peminjaman buku perpustakaan melalui media elektronik </p>
+          <div class="flex flex-wrap gap-2">
+            <span class="text-sm bg-pink-100 text-green-700 px-3 py-1 rounded-full">Vue.js</span>
+            <span class="text-sm bg-red-100 text-red-700 px-3 py-1 rounded-full">Laravel</span>
+            <span class="text-sm bg-orange-100 text-cyan-700 px-3 py-1 rounded-full">Tailwind</span>
+          </div>
+        </div>
+      </div>
+      <!-- Card 3 -->
+      <div class="bg-pink rounded-2xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-transform duration-300" data-aos="flip-right" data-aos-delay="400">
+        <div class="relative">
+          <img src="https://placehold.co/400x250/00A5E3/FFF?text=Proyek+1" alt="Gambar Proyek 1" class="w-full h-52 object-cover">
+          <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+            <a href="#" class="text-white bg-[#00B894] px-4 py-2 rounded-full font-semibold">Lihat Detail</a>
+          </div>
+        </div>
+        <div class="p-6">
+          <h4 class="text-2xl font-bold mb-2">Desain UI/UX Mobile Banking</h4>
+          <p class="text-gray-600 mb-4">Prototipe desain antarmuka aplikasi mobile banking yang modern dan mudah digunakan.</p>
+          <div class="flex flex-wrap gap-2">
+            <span class="text-sm bg-pink-100 text-red-700 px-3 py-1 rounded-full">Figma</span>
+            <span class="text-sm bg-orange-100 text-purple-700 px-3 py-1 rounded-full">Framer</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Kontak Section -->
+<section id="contact" class="py-24 bg-pink-50/100">
+  <div class="container mx-auto px-6">
+    <h3 class="text-3xl font-bold text-center mb-16">Hubungi Saya</h3>
+    <div class="max-w-2xl mx-auto bg-white/80 backdrop-blur-md rounded-2xl shadow-lg p-8 md:p-12 border border-gray-100">
+      <form class="space-y-6">
+        <div class="relative">
+          <i data-lucide="user" class="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-pink-300"></i>
+          <input type="text" placeholder="Nama Lengkap" class="w-full p-4 pl-12 border border-pink-300 rounded-lg focus:ring-2 focus:ring-teal-500 outline-none transition"/>
+        </div>
+        <div class="relative">
+          <i data-lucide="mail" class="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-pink-300"></i>
+          <input type="email" placeholder="Alamat Email" class="w-full p-4 pl-12 border border-pink-300 rounded-lg focus:ring-2 focus:ring-teal-500 outline-none transition"/>
+        </div>
+        <div class="relative">
+          <i data-lucide="message-square" class="absolute left-4 top-6 -translate-y-1/2 w-5 h-5 text-pink-300"></i>
+          <textarea placeholder="Pesan Anda" class="w-full p-4 pl-12 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 outline-none h-40 transition"></textarea>
+        </div>
+         <button class="w-full flex items-center justify-center gap-2 bg-blue-400 text-white py-4 rounded-lg font-semibold hover:bg-blue-500 transition-colors duration-300 shadow-lg">
+          Kirim Pesan <i data-lucide="send" class="w-5 h-5"></i>
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+ <footer class="bg-pink-300 text-white">
+  <div class="container mx-auto py-10 px-6 text-center">
+    <div class="flex justify-center space-x-6 mb-6">
+      <a href="#" class="hover:text-teal-400 transition"><i data-lucide="Github" class="w-7 h-7"></i></a>
+      <a href="#" class="hover:text-teal-400 transition"><i data-lucide="Facebook" class="w-7 h-7"></i></a>
+      <a href="#" class="hover:text-teal-400 transition"><i data-lucide="instagram" class="w-7 h-7"></i></a>
+    </div>
+     <p>© 2025 Fasya Fauziyyah. Dibuat dengan santuy di Kelas Reguler Himasi.</p>
+  </div>
+ </footer>
+ 
+
+<script>
+    lucide.createIcons();
+// -- Efek Mengetik --
+const typingElement = document.getElementById('typing-effect');
+const roles = ["Mahasiswa UBSI", "Web & Mobile Developer", "UI/UX Enthusiast", "Tech Explorer"];
+let roleIndex = 0;
+let charIndex = 0;
+let isDeleting = false;
+
+function type() {
+  const currentRole = roles[roleIndex];
+  let displayText = '';
+
+  if (isDeleting) {
+    displayText = currentRole.substring(0, charIndex - 1);
+    charIndex--;
+  } else {
+    displayText = currentRole.substring(0, charIndex + 1);
+    charIndex++;
+  }
+
+  typingElement.textContent = displayText;
+  typingElement.style.borderRight = '3px solid #0d9488'; // PINKs-600
+
+  let typeSpeed = 200;
+  if (isDeleting) typeSpeed /= 2;
+
+  if (!isDeleting && charIndex === currentRole.length) {
+    typeSpeed = 2000;
+    isDeleting = true;
+  } else if (isDeleting && charIndex === 0) {
+    isDeleting = false;
+    roleIndex = (roleIndex + 1) % roles.length;
+    typeSpeed = 500;
+  }
+  
+  setTimeout(type, typeSpeed);
+}
+
+// Panggil fungsi type saat halaman selesai dimuat
+document.addEventListener('DOMContentLoaded', () => {
+  if (typingElement) {
+    type();
+  }
+});
+</script>
